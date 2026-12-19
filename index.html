@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#F6EFE3">
 <title>아이 그림 심리 리포트 · 마음윤슬</title>
-<meta name="description" content="아이 그림 2~4장과 부모님이 보는 평소 모습을 함께 읽는 1:1 그림 심리 리포트. 그림투사검사(자유화·HTP·빗속의 사람·동적 가족화·동적 학교화) 관점으로 필압·선·공간 배치·대처 자원을 읽고, 엄마·아빠가 건넬 한 마디와 놀이 팁까지 담은 1:1 맞춤 PDF 리포트 · 29,000원.">
+<meta name="description" content="아이의 그림으로 만나는 우리 아이의 마음 신호. 그림 2~4장과 부모님이 보는 평소 모습을 함께 읽는 1:1 그림 심리 리포트. 그림투사검사(자유화·HTP·빗속의 사람·동적 가족화·동적 학교화) 관점으로 필압·선·공간 배치·대처 자원을 읽고, 엄마·아빠가 건넬 한 마디와 놀이 팁까지 담은 1:1 맞춤 PDF 리포트 · 오픈 특가 29,000원 (정가 45,000원).">
 <meta property="og:type" content="website">
 <meta property="og:title" content="아이 그림 심리 리포트 · 마음윤슬">
-<meta property="og:description" content="아이 그림 여러 장(2~4장)과 부모님이 보는 평소 모습을 함께 보는 그림투사검사 관점의 1:1 맞춤 PDF 리포트 · 29,000원">
+<meta property="og:description" content="아이의 그림으로 만나는 우리 아이의 마음 신호. 그림 2~4장과 부모님이 보는 평소 모습을 함께 보는 그림투사검사 관점의 1:1 맞춤 PDF 리포트 · 오픈 특가 29,000원 (정가 45,000원)">
 <meta property="og:url" content="https://bkls8488-ctrl.github.io/yunseul-drawing-report/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23F6EFE3' stroke='%236F8367' stroke-width='3'/%3E%3Cpath d='M14 30c6-6 12-6 18 0s12 6 18 0M14 40c6-6 12-6 18 0s12 6 18 0' fill='none' stroke='%236F8367' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -138,12 +138,19 @@ body::after{
   box-shadow:0 22px 44px -30px rgba(90,70,40,.4);
   text-align:left;
 }
+.cta-offer{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;margin:0 0 12px;font-size:11.5px;font-weight:700;color:var(--terra-deep);letter-spacing:-0.01em}
+.cta-offer .tag{display:inline-flex;align-items:center;padding:3px 9px;border-radius:999px;background:var(--terra);color:#FFF8EF;font-size:10.5px;letter-spacing:.02em}
+.cta-offer .stock{color:var(--ink-2);font-weight:600}
 .cta-top{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:14px}
 .cta-name b{display:block;font-size:14.5px;font-weight:700;letter-spacing:-0.02em;color:var(--ink);line-height:1.4}
 .cta-name span{display:block;margin-top:3px;font-size:11.5px;color:var(--muted);letter-spacing:-0.01em}
-.cta-price{flex:0 0 auto;line-height:1;white-space:nowrap}
+.cta-price{flex:0 0 auto;line-height:1;white-space:nowrap;text-align:right}
+.cta-price s{display:block;font-size:11.5px;color:var(--muted);font-weight:500;margin-bottom:5px;letter-spacing:-0.01em}
 .cta-price b{font-family:var(--serif);font-size:27px;font-weight:700;letter-spacing:-0.03em;color:var(--terra)}
 .cta-price span{font-size:13px;font-weight:700;color:var(--terra);margin-left:2px}
+.cta-bonus{display:flex;align-items:flex-start;gap:7px;margin:11px 0 0;padding:9px 12px;border-radius:10px;background:var(--sage-soft);color:var(--sage-deep);font-size:11.8px;line-height:1.55;font-weight:600;letter-spacing:-0.01em;word-break:keep-all}
+.cta-bonus b{font-weight:800}
+.cta-bonus .ck{flex:0 0 auto;width:16px;height:16px;border-radius:50%;background:var(--sage-deep);color:#FFF8EF;display:grid;place-items:center;font-size:10px;margin-top:1px;line-height:1}
 .cta-fine{margin:10px 0 0;font-size:11.5px;color:var(--muted);text-align:center;letter-spacing:-0.01em;line-height:1.5}
 
 /* ---------- ribbon ---------- */
@@ -267,6 +274,71 @@ body::after{
   color:var(--sage-deep);font-size:12.5px;line-height:1.7;text-align:center;word-break:keep-all;
 }
 
+/* ---------- bonus ---------- */
+.bonus{display:flex;gap:12px;align-items:flex-start;margin-top:12px;padding:15px 16px;border-radius:16px;background:var(--terra-soft);border:1px solid #EFD8C8}
+.bonus-tag{flex:0 0 auto;font-family:var(--serif);font-size:10px;font-weight:700;letter-spacing:.1em;color:#FFF8EF;background:var(--terra);border-radius:999px;padding:4px 8px;margin-top:2px}
+.bonus-txt b{display:block;font-size:14px;font-weight:700;letter-spacing:-0.02em;color:var(--ink);line-height:1.45}
+.bonus-txt p{margin:4px 0 0;font-size:12.3px;line-height:1.7;color:var(--ink-2);word-break:keep-all}
+
+/* ---------- sample report ---------- */
+.sample{margin-top:32px}
+.sample-head{text-align:center}
+.sample-kicker{font-size:10px;letter-spacing:.22em;color:var(--sage-deep);font-weight:700}
+.sample-head h3{margin:8px 0 0;font-family:var(--serif);font-size:clamp(19px,4.8vw,24px);font-weight:600;letter-spacing:-0.03em;color:var(--ink);line-height:1.4;word-break:keep-all}
+.sample-sub{margin:8px auto 0;max-width:32em;font-size:12.5px;line-height:1.7;color:var(--ink-2);word-break:keep-all}
+.sample-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;max-width:470px;margin:14px auto}
+.sample-tab{display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 5px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink-2);font-size:11.3px;font-weight:600;letter-spacing:-0.02em;line-height:1.3;cursor:pointer;transition:background .15s,border-color .15s,color .15s;word-break:keep-all}
+.sample-tab .n{font-family:var(--serif);font-size:10.5px;font-weight:700;letter-spacing:.06em;color:var(--terra)}
+.sample-tab.is-on{background:var(--sage-deep);border-color:var(--sage-deep);color:#F9F3E7}
+.sample-tab.is-on .n{color:var(--mustard)}
+.sample-deck{max-width:420px;margin:0 auto}
+.spage{display:none;position:relative;background:#FFFDF7;border:1px solid #E3D6C1;border-radius:14px;padding:24px 18px 14px;box-shadow:0 26px 46px -32px rgba(80,60,30,.5)}
+.spage.is-on{display:block}
+.spage::before{content:"";position:absolute;top:-9px;left:50%;width:72px;height:18px;transform:translateX(-50%) rotate(-1.2deg);background:rgba(216,166,75,.38);border-left:1px dashed rgba(160,120,40,.3);border-right:1px dashed rgba(160,120,40,.3)}
+.spage-top{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:9px;letter-spacing:.12em;color:var(--muted);font-weight:600}
+.spage-no{color:var(--terra);letter-spacing:.06em;white-space:nowrap}
+.spage-title-row{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-top:13px;padding-bottom:12px;border-bottom:1px solid var(--line-soft)}
+.spage-kicker{font-size:9px;letter-spacing:.16em;color:var(--sage-deep);font-weight:700}
+.spage-title{margin:5px 0 0;font-family:var(--serif);font-size:20px;font-weight:600;letter-spacing:-0.03em;color:var(--ink);line-height:1.35;word-break:keep-all}
+.spage-meta{margin-top:5px;font-size:10.5px;color:var(--muted);letter-spacing:-0.01em;line-height:1.5}
+.spage-badge{flex:0 0 auto;font-size:9.5px;font-weight:700;padding:3px 8px;border-radius:999px;background:var(--terra-soft);color:var(--terra-deep);letter-spacing:-0.01em;white-space:nowrap}
+.spage h5{display:flex;align-items:center;gap:6px;margin:15px 0 0;font-family:var(--serif);font-size:13.5px;font-weight:600;letter-spacing:-0.02em;color:var(--ink);line-height:1.45}
+.spage h5::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--terra);flex:0 0 auto}
+.obs{display:flex;flex-direction:column;gap:7px;margin-top:9px}
+.obs-row{display:flex;gap:10px;align-items:flex-start;padding:9px 10px;border-radius:10px;background:#FBF6EC;border:1px solid var(--line-soft)}
+.obs-lbl{flex:0 0 38px;font-size:10.8px;font-weight:700;color:var(--sage-deep);line-height:1.5;padding-top:1px}
+.obs-main{flex:1;min-width:0}
+.obs-main b{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:11.8px;font-weight:700;color:var(--ink);letter-spacing:-0.015em;line-height:1.45}
+.obs-main > span{display:block;margin-top:2px;font-size:10.8px;color:var(--ink-2);line-height:1.55;word-break:keep-all}
+.lvl{display:inline-flex;align-items:center;gap:2.5px;vertical-align:middle;margin-left:2px}
+.lvl i{display:block;width:5px;height:5px;border-radius:50%;background:#E3D8C6}
+.lvl i.on{background:var(--terra)}
+.signal{margin-top:12px;padding:12px 13px;border-radius:12px;background:var(--terra-soft);border:1px solid #EFD8C8}
+.signal-k{font-size:9px;letter-spacing:.14em;font-weight:700;color:var(--terra-deep)}
+.signal p{margin:5px 0 0;font-family:var(--serif);font-size:13.8px;line-height:1.6;color:var(--ink);letter-spacing:-0.02em;word-break:keep-all}
+.signal .chips{margin-top:8px;display:flex;flex-wrap:wrap;gap:5px}
+.signal .chip{font-size:10.5px;padding:4px 8px;border-radius:999px;background:#FFF8EF;color:var(--terra-deep);font-weight:600;letter-spacing:-0.01em}
+.sp-diagram{margin-top:12px;padding:9px 9px 7px;border-radius:12px;background:#FFF;border:1px solid var(--line-soft)}
+.sp-diagram svg{display:block;width:100%;height:auto}
+.sp-cap{margin:5px 0 0;font-size:10px;color:var(--muted);text-align:center;letter-spacing:-0.01em;word-break:keep-all}
+.read{display:flex;flex-direction:column;gap:7px;margin-top:9px}
+.read-row{padding:9px 11px;border-radius:10px;background:#FBF6EC;border:1px solid var(--line-soft)}
+.read-row b{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:11.8px;font-weight:700;color:var(--ink);letter-spacing:-0.015em;line-height:1.45}
+.read-row .tagm{font-size:9.5px;font-weight:700;color:var(--sage-deep);background:var(--sage-soft);border-radius:999px;padding:2px 7px;letter-spacing:-0.01em;white-space:nowrap}
+.read-row p{margin:3px 0 0;font-size:10.8px;line-height:1.62;color:var(--ink-2);word-break:keep-all}
+.quotes{display:flex;flex-direction:column;gap:7px;margin-top:9px}
+.quote{margin:0;padding:9px 11px 8px 12px;border-left:3px solid var(--terra);border-radius:0 10px 10px 0;background:#FCF3EC;font-family:var(--serif);font-size:12.2px;line-height:1.58;color:var(--ink);letter-spacing:-0.015em;word-break:keep-all}
+.quote small{display:block;margin-top:3px;font-family:var(--sans);font-size:9.5px;color:var(--muted);letter-spacing:.02em}
+.swap{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:9px;padding:9px 11px;border-radius:10px;background:#FBF6EC;border:1px solid var(--line-soft);font-size:10.8px;color:var(--ink-2);line-height:1.5}
+.swap .no{color:var(--muted);text-decoration:line-through}
+.swap .arw{color:var(--terra);font-weight:700}
+.swap .yes{font-weight:700;color:var(--sage-deep)}
+.tips{display:flex;flex-direction:column;gap:7px;margin:9px 0 0;padding:0;list-style:none}
+.tips li{padding:9px 11px;border-radius:10px;background:#F1F5EC;border:1px solid #E0E8D8;font-size:10.8px;line-height:1.6;color:var(--ink-2);word-break:keep-all}
+.tips li b{display:block;font-size:11.5px;font-weight:700;color:var(--ink);margin-bottom:2px;letter-spacing:-0.01em}
+.spage-foot{display:flex;justify-content:space-between;gap:8px;margin-top:13px;padding-top:9px;border-top:1px dashed var(--line);font-size:9px;letter-spacing:.04em;color:var(--muted)}
+.sample-note{margin:12px auto 0;max-width:34em;font-size:10.8px;line-height:1.65;color:var(--muted);text-align:center;word-break:keep-all}
+
 /* ---------- steps ---------- */
 .steps{list-style:none;margin:4px 0 0;padding:0}
 .step{position:relative;display:flex;gap:15px;padding-bottom:22px}
@@ -304,7 +376,9 @@ body::after{
   background:var(--sage-soft);color:var(--sage-deep);font-size:12.5px;line-height:1.5;
 }
 .sel-note b{font-weight:700}
-.sel-note .sel-price{font-family:var(--serif);font-size:15px;font-weight:700;letter-spacing:-0.02em;white-space:nowrap}
+.sel-note .sel-sub{display:block;margin-top:2px;font-size:10.8px;color:var(--ink-2);font-weight:500;opacity:.85}
+.sel-note .sel-price{font-family:var(--serif);font-size:15px;font-weight:700;letter-spacing:-0.02em;white-space:nowrap;text-align:right}
+.sel-note .sel-price s{display:block;font-size:10.5px;font-weight:500;color:var(--muted);text-decoration:line-through;letter-spacing:0}
 .form-alert{background:#FBEAE3;color:#9E4A2C;border-radius:10px;padding:11px 14px;font-size:12.5px;margin:0 0 14px;line-height:1.55}
 .field{margin-bottom:18px}
 .lbl{display:block;font-size:13.5px;font-weight:700;color:var(--ink);letter-spacing:-0.01em;margin-bottom:7px;line-height:1.5}
@@ -412,6 +486,7 @@ select.inp{
 .bb-inner{max-width:var(--wrap);margin:0 auto;display:flex;align-items:center;gap:12px}
 .bb-price{flex:0 0 auto;line-height:1.2}
 .bb-price span{display:block;font-size:10.5px;color:var(--muted)}
+.bb-price span s{font-size:10px;font-weight:500;margin-left:3px;text-decoration:line-through;color:var(--muted);opacity:.9}
 .bb-price b{font-family:var(--serif);font-size:18px;color:var(--terra);letter-spacing:-0.02em}
 .bb-btn{
   flex:1;display:flex;align-items:center;justify-content:center;gap:7px;
@@ -445,6 +520,8 @@ select.inp{
 .srow:last-child{border-bottom:0}
 .srow .k{color:var(--muted);flex:0 0 auto}
 .srow .v{color:var(--ink);font-weight:600;text-align:right;word-break:break-word}
+.srow .v.s-old{color:var(--muted);font-weight:500;text-decoration:line-through}
+.srow .v.s-sale{color:var(--terra-deep)}
 .srow.total .k{color:var(--ink-2);font-weight:600}
 .srow.total .v{font-family:var(--serif);font-size:19px;color:var(--terra);font-weight:700;letter-spacing:-0.02em}
 .kp-btn{
@@ -487,25 +564,27 @@ select.inp{
   <section class="hero">
     <div class="wrap">
       <div class="hero-inner">
-        <p class="badge"><span class="dot" aria-hidden="true"></span>그림 2~4장 + 평소 모습 · 1:1 맞춤 리포트</p>
+        <p class="badge"><span class="dot" aria-hidden="true"></span>아이 그림 심리 · 1:1 맞춤 리포트</p>
         <h1>
-          <span class="t-soft">아이 그림 여러 장,</span><br>
-          평소 모습과 함께<br>
+          <span class="t-soft">아이의 그림으로</span><br>
+          만나는 우리 아이의<br>
           <span class="t-accent">마음 신호
             <svg class="underline" viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path d="M3 8C40 2 70 11 104 6S170 2 197 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
-          </span>를 읽어요
+          </span>
         </h1>
-        <p class="hero-sub">말로 다 못 하는 마음은, 그림에 먼저 남아요.<br>그림 한 장만으로 단정하지 않고, 아이 그림 2~4장의 흐름과<br>부모님이 지켜본 평소 모습을 함께 살펴요.<br>상담 현장의 그림투사검사 관점으로 필압·선·배치·대처 자원을 읽고,<br>오늘 밤 건넬 한 마디까지 담아 드려요.</p>
+        <p class="hero-sub">말로 다 못 하는 마음은, 그림에 먼저 남아요.<br>아이가 먼저 집어 든 색, 선의 힘, 종이 위의 자리.<br>상담 현장의 그림투사검사 관점으로<br>필압·선·배치·대처 자원을 읽고,<br>부모님이 지켜본 평소 모습과 겹쳐<br>오늘 밤 건넬 한 마디까지 담아 드려요.</p>
 
         <div class="hero-cta">
+          <p class="cta-offer"><span class="tag">오픈 특가</span><span>35% OFF</span><span class="stock">· 선착순 20명</span></p>
           <div class="cta-top">
             <div class="cta-name">
               <b>아이 그림 심리 리포트</b>
               <span>1:1 맞춤 PDF · 24시간 내 발송</span>
             </div>
-            <div class="cta-price"><b>29,000</b><span>원</span></div>
+            <div class="cta-price"><s>정가 45,000원</s><b>29,000</b><span>원</span></div>
           </div>
           <a class="btn btn-primary" href="#order" data-scroll="order">지금 신청하기 <span class="arrow" aria-hidden="true">→</span></a>
+          <p class="cta-bonus"><span class="ck" aria-hidden="true">✓</span><span>리포트 발송 후 궁금한 점 <b>1가지 추가 질문 답변</b> 포함 (이메일 · 인스타 DM)</span></p>
           <p class="cta-fine">신청서 작성 → 카카오페이 29,000원 입금 → 그림 2~4장 전송</p>
         </div>
       </div>
@@ -515,7 +594,7 @@ select.inp{
   <!-- RIBBON -->
   <div class="ribbon" aria-label="리포트에 담기는 내용 요약">
     <div class="ribbon-inner">
-      <span>그림 2~4장의 흐름 · 배치 신호</span>
+      <span>필압 · 선 · 배치 신호</span>
       <span>평소 모습과 맞춰 보는 마음 신호</span>
       <span>건넬 한 마디 &amp; 놀이 팁</span>
     </div>
@@ -527,7 +606,7 @@ select.inp{
       <div class="sec-head">
         <div class="sec-meta"><span class="sec-no">01</span><span>For Parents</span></div>
         <h2>이런 부모님께 추천해요</h2>
-        <p class="sec-sub">그림은 아이가 가진 말 중에서 가장 솔직한 쪽이에요. 한 장의 느낌만으로 서두르지 않고, 여러 장과 평소 모습을 함께 보며 이런 순간에 꺼내 보시면 좋아요.</p>
+        <p class="sec-sub">그림은 아이가 가진 말 중에서 가장 솔직한 쪽이에요. 이런 순간에 꺼내 보시면 좋아요.</p>
       </div>
       <div class="reco-list">
         <div class="reco">
@@ -580,7 +659,7 @@ select.inp{
       <div class="sec-head">
         <div class="sec-meta"><span class="sec-no">02</span><span>Drawing Types</span></div>
         <h2>어떤 그림으로 볼까요?</h2>
-        <p class="sec-sub">그림마다 아이의 마음을 비추는 창이 달라요. 상담 현장에서 쓰는 그림투사검사 관점으로, 아이의 시기와 궁금한 것에 맞는 그림을 2~4장 골라 함께 보내 주세요.</p>
+        <p class="sec-sub">그림마다 아이의 마음을 비추는 창이 달라요. 상담 현장에서 쓰는 그림투사검사 관점으로, 아이의 시기와 궁금한 것에 맞는 그림을 골라 주세요. 더 정확한 리포트를 위해 그림 2~4장(예: HTP·빗속의 사람)과 평소 모습 체크를 함께 보내 주시면 좋아요.</p>
       </div>
 
       <div class="dtype-list">
@@ -636,7 +715,7 @@ select.inp{
         </article>
       </div>
 
-      <p class="report-note">어떤 그림을 골라야 할지 모르겠다면, 아이가 최근에 그린 그림 2~4장을 그대로 보내 주세요.<br>HTP와 빗속의 사람처럼 서로 다른 그림을 함께 보내면 더 좋아요. 그림의 특징을 보고 상담사가 맞춰 읽어 드려요.</p>
+      <p class="report-note">어떤 그림을 골라야 할지 모르겠다면, 아이가 최근에 그린 그림 2~4장을 그대로 보내 주세요.<br>그림의 특징을 보고 상담사가 맞춰 읽어 드려요.</p>
     </div>
   </section>
 
@@ -646,7 +725,7 @@ select.inp{
       <div class="sec-head">
         <div class="sec-meta"><span class="sec-no">03</span><span>In the Report</span></div>
         <h2>리포트에 담기는 내용</h2>
-        <p class="sec-sub">그림투사검사에서 보는 관찰 포인트를, 엄마·아빠가 바로 알아볼 수 있는 말로 풀어 씁니다. 그림 여러 장에서 반복되는 신호와 평소 모습을 겹쳐 읽어요.</p>
+        <p class="sec-sub">그림투사검사에서 보는 관찰 포인트를, 엄마·아빠가 바로 알아볼 수 있는 말로 풀어 씁니다. 그림에서 보이는 신호를 평소 모습과 겹쳐 읽어요.</p>
       </div>
 
       <div class="rblock">
@@ -663,7 +742,7 @@ select.inp{
           <span class="rblock-no">02</span>
           <h3>검사 그림의 초점 — 아이가 보낸 신호</h3>
         </div>
-        <p>HTP라면 집의 안정감, 나무의 성장 에너지, 사람의 자기상과 대인관계를 읽어요. 빗속의 사람이라면 비(스트레스)의 크기와 우산·비옷·피난처 같은 대처 자원을 살펴요. 가족화에서는 정서적 거리와 역할, 학교화에서는 학교·선생님·또래 사이의 적응과 긴장을 봐요. 자유화라면 지금 아이가 끌려 있는 감정과 관심사부터요. 그림이 여러 장이면 검사마다 다른 창으로 보이는 신호를 나란히 놓고, 반복해서 나타나는 결인지 장면에 따라 달라지는 결인지 비교해서 읽어요.</p>
+        <p>HTP라면 집의 안정감, 나무의 성장 에너지, 사람의 자기상과 대인관계를 읽어요. 빗속의 사람이라면 비(스트레스)의 크기와 우산·비옷·피난처 같은 대처 자원을 살펴요. 가족화에서는 정서적 거리와 역할, 학교화에서는 학교·선생님·또래 사이의 적응과 긴장을 봐요. 자유화라면 지금 아이가 끌려 있는 감정과 관심사부터요. 검사마다 다른 창으로 보이는 신호를 나란히 놓고, 반복해서 나타나는 결인지 장면에 따라 달라지는 결인지 비교해서 읽어요.</p>
         <div class="chips"><span class="chip">가정 내 안정감</span><span class="chip">성장 에너지 · 자기상</span><span class="chip">스트레스와 대처 자원</span><span class="chip">가족 거리와 역할</span><span class="chip">학교 적응</span></div>
       </div>
 
@@ -690,29 +769,194 @@ select.inp{
           <span class="rblock-no">05</span>
           <h3>그림과 평소 모습을 맞춰 읽기</h3>
         </div>
-        <p>그림에서 보인 신호가 신청서에 체크·메모해 주신 <b>평소 모습</b>(낯선 곳에서의 긴장, 분리 불안, 또래 관계의 조심스러움, 잠자리 예민함 등)과 어떻게 이어지는지 짚어 드려요. 그림 한 장만으로 단정하지 않고, 여러 장의 흐름과 일상 행동을 함께 봅니다. 그림과 평소 모습이 서로 다르게 느껴질 때는 그 간극이 무엇을 말하는지도 함께 살펴요.</p>
+        <p>그림에서 보인 신호가 신청서에 체크·메모해 주신 <b>평소 모습</b>(낯선 곳에서의 긴장, 분리 불안, 또래 관계의 조심스러움, 잠자리 예민함 등)과 어떻게 이어지는지 짚어 드려요. 그림과 평소 모습이 서로 다르게 느껴질 때는 그 간극이 무엇을 말하는지도 함께 살펴요.</p>
         <div class="chips"><span class="chip">그림 신호와 일상 행동 대조</span><span class="chip">일상에서 이미 쓰고 있는 강점</span><span class="chip">집에서 지켜볼 한 가지</span></div>
       </div>
 
-      <div class="paper-wrap">
-        <div class="paper" aria-label="리포트 미리보기 예시">
-          <div class="paper-top">REPORT · 미리보기</div>
-          <div class="paper-title">○○이의 그림 여러 장</div>
-          <div class="paper-dots" aria-hidden="true">
-            <i style="background:#B9643F"></i><i style="background:#D8A64B"></i><i style="background:#6F8367"></i><i style="background:#7C97A6"></i><i style="background:#8A6A4F"></i>
-          </div>
-          <ul class="paper-list">
-            <li><span>필압 · 선 · 배치에서 보이는 신호</span></li>
-            <li><span>검사 그림별 초점과 마음 신호</span></li>
-            <li><span>그림 여러 장의 흐름 · 평소 모습과 맞춰 보기</span></li>
-            <li><span>아이가 지금 가장 원하는 것</span></li>
-            <li><span>오늘 건넬 한 마디</span></li>
-            <li><span>그림에서 시작하는 질문 · 놀이</span></li>
-          </ul>
-          <div class="paper-foot">마음윤슬 · 1:1 맞춤 PDF 리포트</div>
+      <div class="bonus">
+        <span class="bonus-tag">BONUS</span>
+        <div class="bonus-txt">
+          <b>리포트 발송 후, 궁금한 점 1가지 추가 질문 답변</b>
+          <p>리포트를 다 읽고도 “이 부분은 무슨 뜻이에요?” 하는 질문이 남을 수 있어요. 궁금한 점 <b>한 가지</b>를 이메일 또는 인스타그램 DM으로 보내 주시면 추가로 답변해 드려요.</p>
         </div>
       </div>
-      <p class="report-note">이 리포트는 표준화된 심리검사나 의학적 진단이 아니에요.<br>그림 한 장만으로 단정하지 않고, 여러 장의 흐름과 부모님이 지켜본 일상 행동을 함께 보며 읽는 다정한 참고서예요.</p>
+
+      <!-- SAMPLE PREVIEW -->
+      <div class="sample" id="sample">
+        <div class="sample-head">
+          <div class="sample-kicker">SAMPLE REPORT</div>
+          <h3>29,000원을 내면, 실제로 이런 리포트를 받아요</h3>
+          <p class="sample-sub">7살 서윤이(가명)의 <b>HTP + 빗속의 사람</b> 그림으로 만든 3쪽짜리 <b>가상 예시</b>예요. 탭을 눌러 쪽별로 넘겨 보세요.</p>
+        </div>
+        <div class="sample-tabs" role="tablist" aria-label="리포트 샘플 3쪽">
+          <button class="sample-tab is-on" type="button" role="tab" aria-selected="true" data-page="0"><span class="n">PAGE 01</span><span>요약 · 마음 신호</span></button>
+          <button class="sample-tab" type="button" role="tab" aria-selected="false" data-page="1"><span class="n">PAGE 02</span><span>HTP · PITR 읽기</span></button>
+          <button class="sample-tab" type="button" role="tab" aria-selected="false" data-page="2"><span class="n">PAGE 03</span><span>부모 처방</span></button>
+        </div>
+
+        <div class="sample-deck">
+          <!-- SAMPLE PAGE 1 -->
+          <article class="spage is-on" data-page="0" role="tabpanel" aria-label="샘플 1쪽: 요약 · 마음 신호">
+            <div class="spage-top"><span>마음윤슬 · 아이 그림 심리 리포트</span><span class="spage-no">PAGE 01 / 03</span></div>
+            <div class="spage-title-row">
+              <div>
+                <div class="spage-kicker">SUMMARY · 마음 신호 요약</div>
+                <h4 class="spage-title">서윤이의 마음 신호</h4>
+                <div class="spage-meta">7살 (가명) · HTP + 빗속의 사람 · 평소 모습 2개</div>
+              </div>
+              <span class="spage-badge">가상 예시</span>
+            </div>
+
+            <h5>그림에서 먼저 보인 것</h5>
+            <div class="obs">
+              <div class="obs-row">
+                <span class="obs-lbl">필압</span>
+                <div class="obs-main">
+                  <b>또렷하고 힘 있는 선 <span class="lvl" aria-label="5점 만점에 4"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></b>
+                  <span>자신감이 있을 때 나오는 선이에요. 칭찬을 들으면 더 또렷해져요.</span>
+                </div>
+              </div>
+              <div class="obs-row">
+                <span class="obs-lbl">색채</span>
+                <div class="obs-main">
+                  <b>따뜻한 주황 · 노랑 · 초록 <span class="lvl" aria-label="5점 만점에 4"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></b>
+                  <span>사람과 관계 속에서 에너지를 얻는 아이예요.</span>
+                </div>
+              </div>
+              <div class="obs-row">
+                <span class="obs-lbl">배치</span>
+                <div class="obs-main">
+                  <b>종이 가운데, 여백 고른 편 <span class="lvl" aria-label="5점 만점에 4"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></b>
+                  <span>안정적으로 자기 자리를 잡고 있어요.</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="signal">
+              <div class="signal-k">CORE SIGNAL · 핵심 마음 신호</div>
+              <p>“씩씩해 보여도, 새 환경 앞에서는 엄마가 옆에 있어 주길 바라는 마음”</p>
+              <div class="chips"><span class="chip">칭찬에 힘을 받아요</span><span class="chip">준비할 시간이 필요해요</span></div>
+            </div>
+
+            <div class="sp-diagram">
+              <svg viewBox="0 0 320 150" role="img" aria-label="HTP 배치 도식: 종이에 집, 사람, 나무가 고르게 놓인 모습">
+                <rect x="8" y="8" width="304" height="134" rx="8" fill="#FFFDF7" stroke="#E3D6C1" stroke-dasharray="4 4"/>
+                <path d="M24 118h272" fill="none" stroke="#EAE0D0" stroke-width="1.5" stroke-dasharray="3 4"/>
+                <path d="M46 70l20-18 20 18" fill="#F5E4DA" stroke="#B9643F" stroke-width="2" stroke-linejoin="round"/>
+                <rect x="46" y="70" width="40" height="34" fill="#FFF8EF" stroke="#B9643F" stroke-width="2"/>
+                <rect x="60" y="86" width="11" height="18" fill="#E8EEE3" stroke="#B9643F" stroke-width="1.4"/>
+                <path d="M244 118V80" fill="none" stroke="#8A6A4F" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="244" cy="66" r="20" fill="#E8EEE3" stroke="#6F8367" stroke-width="2"/>
+                <circle cx="258" cy="78" r="10" fill="#E8EEE3" stroke="#6F8367" stroke-width="2"/>
+                <circle cx="158" cy="72" r="7.5" fill="#F5E4DA" stroke="#6F8367" stroke-width="1.8"/>
+                <path d="M158 80v20M146 88h24M158 100l-8 18M158 100l8 18" fill="none" stroke="#6F8367" stroke-width="1.8" stroke-linecap="round"/>
+                <circle cx="282" cy="34" r="7" fill="#F8E7C4" stroke="#D8A64B" stroke-width="1.6"/>
+                <path d="M282 20v-6M296 34h6M290 24l4-4M274 24l-4-4M268 34h-6" fill="none" stroke="#D8A64B" stroke-width="1.6" stroke-linecap="round"/>
+                <text x="66" y="133" text-anchor="middle" font-size="9" fill="#8B7E6F">집</text>
+                <text x="158" y="133" text-anchor="middle" font-size="9" fill="#8B7E6F">사람</text>
+                <text x="244" y="133" text-anchor="middle" font-size="9" fill="#8B7E6F">나무</text>
+              </svg>
+            </div>
+            <p class="sp-cap">집 · 나무 · 사람이 종이 가운데에 고르게 자리했어요.</p>
+
+            <div class="spage-foot"><span>마음윤슬 · 윤슬마음연구소</span><span>1:1 맞춤 PDF 리포트</span></div>
+          </article>
+
+          <!-- SAMPLE PAGE 2 -->
+          <article class="spage" data-page="1" role="tabpanel" aria-label="샘플 2쪽: HTP · PITR 상세 읽기">
+            <div class="spage-top"><span>마음윤슬 · 아이 그림 심리 리포트</span><span class="spage-no">PAGE 02 / 03</span></div>
+            <div class="spage-title-row">
+              <div>
+                <div class="spage-kicker">HTP · PITR DETAIL</div>
+                <h4 class="spage-title">집·나무·사람, 그리고 비 오는 날의 우산</h4>
+                <div class="spage-meta">그림 두 장에서 반복되는 신호와 달라지는 신호</div>
+              </div>
+              <span class="spage-badge">가상 예시</span>
+            </div>
+
+            <h5>HTP — 집 · 나무 · 사람</h5>
+            <div class="read">
+              <div class="read-row">
+                <b>집 <span class="tagm">가정 안에서의 안정감</span></b>
+                <p>창과 문이 또렷하고 굴뚝에 연기가 나요. 가정 안에서 따뜻함을 느끼고, 가족이 함께하는 시간을 중요하게 여겨요.</p>
+              </div>
+              <div class="read-row">
+                <b>나무 <span class="tagm">성장 에너지</span></b>
+                <p>뿌리를 보이고 열매가 열린 나무예요. 성장 에너지가 좋고, 어른의 칭찬 한마디에 쑥쑥 자라요.</p>
+              </div>
+              <div class="read-row">
+                <b>사람 <span class="tagm">자기상 · 관계</span></b>
+                <p>가족이 나란히 손을 잡고 웃고 있어요. 관계 속에서 안정감을 얻는 아이로 읽혀요.</p>
+              </div>
+            </div>
+
+            <h5>빗속의 사람 — 비와 우산</h5>
+            <div class="read">
+              <div class="read-row">
+                <b>비 <span class="tagm">스트레스의 크기</span></b>
+                <p>굵은 빗줄기가 여러 개예요. 7살이 되어 새 반이 된 요즘, 긴장이 조금 높은 상태로 보여요.</p>
+              </div>
+              <div class="read-row">
+                <b>우산 <span class="tagm">대처 자원</span></b>
+                <p>큼직한 우산을 엄마와 함께 썼어요. 힘든 순간에 부모와의 연결이 가장 큰 힘이 되어 줘요.</p>
+              </div>
+            </div>
+
+            <div class="sp-diagram">
+              <svg viewBox="0 0 320 132" role="img" aria-label="빗속의 사람 도식: 빗줄기 아래 우산을 쓴 사람">
+                <rect x="8" y="8" width="304" height="116" rx="8" fill="#FFFDF7" stroke="#E3D6C1" stroke-dasharray="4 4"/>
+                <g fill="none" stroke="#7C97A6" stroke-width="2" stroke-linecap="round">
+                  <path d="M36 26l-7 14M62 20l-7 14M88 26l-7 14M114 20l-7 14M210 20l-7 14M236 26l-7 14M262 20l-7 14M288 26l-7 14"/>
+                </g>
+                <path d="M116 66a44 44 0 0 1 88 0Z" fill="#F5E4DA" stroke="#B9643F" stroke-width="2.2" stroke-linejoin="round"/>
+                <path d="M160 66v30a6 6 0 0 0 12 0" fill="none" stroke="#B9643F" stroke-width="2.2" stroke-linecap="round"/>
+                <circle cx="136" cy="78" r="5" fill="#E8EEE3" stroke="#6F8367" stroke-width="1.6"/>
+                <path d="M136 83v12M130 88h12M136 95l-4 8M136 95l4 8" fill="none" stroke="#6F8367" stroke-width="1.8" stroke-linecap="round"/>
+                <text x="16" y="116" font-size="9" fill="#7C97A6">비 = 스트레스의 크기</text>
+                <text x="304" y="116" text-anchor="end" font-size="9" fill="#B9643F">우산 = 대처 자원</text>
+              </svg>
+            </div>
+            <p class="sp-cap">비는 스트레스의 크기, 우산은 아이가 스스로 꺼낸 대처 자원을 뜻해요.</p>
+
+            <div class="spage-foot"><span>마음윤슬 · 윤슬마음연구소</span><span>1:1 맞춤 PDF 리포트</span></div>
+          </article>
+
+          <!-- SAMPLE PAGE 3 -->
+          <article class="spage" data-page="2" role="tabpanel" aria-label="샘플 3쪽: 부모 처방">
+            <div class="spage-top"><span>마음윤슬 · 아이 그림 심리 리포트</span><span class="spage-no">PAGE 03 / 03</span></div>
+            <div class="spage-title-row">
+              <div>
+                <div class="spage-kicker">FOR PARENTS · 오늘 밤 건넬 한 마디</div>
+                <h4 class="spage-title">엄마·아빠가 건넬 한 마디</h4>
+                <div class="spage-meta">바로 말해 볼 수 있는 문장과 집에서 이어질 놀이</div>
+              </div>
+              <span class="spage-badge">가상 예시</span>
+            </div>
+
+            <h5>오늘 밤 건넬 말 3가지</h5>
+            <div class="quotes">
+              <p class="quote">“서윤아, 오늘 이 그림 그리느라 정말 정성을 다 쏟았구나.”<small>강점을 먼저 알아주는 한 마디</small></p>
+              <p class="quote">“비 오는 날, 큰 우산을 그렸네? 어떤 날에 이 우산을 펼치고 싶어?”<small>그림에서 시작하는 질문</small></p>
+              <p class="quote">“서윤이 오늘 하루는 어땠어? 엄마는 네 이야기 들을 준비가 되어 있어.”<small>잠들기 전 마음을 여는 한 마디</small></p>
+            </div>
+
+            <h5>이렇게 바꿔 말해 보세요</h5>
+            <div class="swap"><span class="no">“이거 뭐야?”</span><span class="arw">→</span><span class="yes">“여기선 무슨 일이 일어나고 있어?”</span></div>
+
+            <h5>집에서 이어서 해볼 놀이 2가지</h5>
+            <ul class="tips">
+              <li><b>1. 오늘의 기분 색 찾기</b>오늘 기분을 색 하나로 고르고, 그 색으로 종이에 자유롭게 낙서해 보기. 아이가 고른 색을 다그치지 않고 “그런 기분이었구나” 하고 받아 주세요.</li>
+              <li><b>2. 우리 가족 비 오는 날 그림</b>비 오는 날 가족이 함께 하고 싶은 일을 그림으로 그려 보기. 아이가 먼저 말을 꺼낼 때까지 기다려 주세요.</li>
+            </ul>
+
+            <div class="spage-foot"><span>마음윤슬 · 윤슬마음연구소</span><span>1:1 맞춤 PDF 리포트</span></div>
+          </article>
+        </div>
+
+        <p class="sample-note">위 내용은 7살 서윤이(가명)의 가상 예시로, 실제 아이의 이름·이야기와는 무관해요. 리포트의 해석은 진단이 아닌 참고용이에요.</p>
+      </div>
+
+      <p class="report-note">이 리포트는 표준화된 심리검사나 의학적 진단이 아니에요.<br>그림과 부모님이 지켜본 일상 행동을 함께 보며 읽는 다정한 참고서예요.</p>
     </div>
   </section>
 
@@ -728,15 +972,15 @@ select.inp{
         <li class="step">
           <span class="step-no">01</span>
           <div class="step-body">
-            <b>신청서 작성 &amp; 29,000원 카카오페이 입금</b>
-            <p>아래 신청서를 적어 주시고, 카카오페이로 29,000원을 송금해 주세요. 평소 모습 체크는 선택이지만, 해당하는 것을 골라 주시면 그림과 함께 읽어 드려요.</p>
+            <b>신청서 작성 &amp; 카카오페이 오픈 특가 29,000원 입금</b>
+            <p>아래 신청서를 적어 주시고, 카카오페이로 오픈 특가 29,000원(정가 45,000원)을 송금해 주세요. 평소 모습 체크는 선택이지만, 해당하는 것을 골라 주시면 그림과 함께 읽어 드려요.</p>
           </div>
         </li>
         <li class="step">
           <span class="step-no">02</span>
           <div class="step-body">
             <b>그림 사진 2~4장 전송</b>
-            <p>신청서에서 고른 그림 종류에 맞춰 그린 그림을 2~4장 찍어 보내 주세요. 예를 들어 <b>HTP(집·나무·사람)</b>와 <b>빗속의 사람(PITR)</b>을 함께 보내 주시면 좋아요. 얼굴·이름·학교 이름이 보이면 가려서 찍어 주세요.</p>
+            <p>더 정확한 리포트를 위해 그림 2~4장(예: <b>HTP</b>·<b>빗속의 사람</b>)과 평소 모습 체크를 함께 보내 주세요. 신청서에서 고른 그림 종류에 맞춰 그린 그림을 찍어 보내시면 돼요. 얼굴·이름·학교 이름이 보이면 가려서 찍어 주세요.</p>
             <div class="link-chips">
               <a class="link-chip" href="mailto:bkiczg@naver.com">✉ bkiczg@naver.com</a>
               <a class="link-chip" href="https://www.instagram.com/maeum_yunseul/" target="_blank" rel="noopener">@maeum_yunseul DM</a>
@@ -747,7 +991,7 @@ select.inp{
           <span class="step-no">03</span>
           <div class="step-body">
             <b>24시간 내 PDF 리포트 발송</b>
-            <p>사진과 신청 정보를 모두 받은 뒤, 신청하신 이메일로 A4 PDF 리포트를 보내 드려요.</p>
+            <p>사진과 신청 정보를 모두 받은 뒤, 신청하신 이메일로 A4 PDF 리포트를 보내 드려요. 리포트를 다 읽고 궁금한 점이 생기면 <b>1가지 추가 질문</b>을 이메일·인스타 DM으로 보내 주세요.</p>
           </div>
         </li>
       </ol>
@@ -760,11 +1004,11 @@ select.inp{
       <div class="sec-head">
         <div class="sec-meta"><span class="sec-no">05</span><span>Order</span></div>
         <h2>신청서 작성</h2>
-        <p class="sec-sub">아래 정보를 적어 주시고 카카오페이로 29,000원을 입금해 주세요. <b>평소 모습 체크</b>는 선택이라 해당하는 것만 여러 개 골라 주시면 돼요. 주문이 접수되면 그림 사진 보내는 곳을 안내해 드려요.</p>
+        <p class="sec-sub">아래 정보를 적어 주시고 카카오페이로 <b>오픈 특가 29,000원</b>(정가 45,000원)을 입금해 주세요. <b>평소 모습 체크</b>는 선택이라 해당하는 것만 여러 개 골라 주시면 돼요. 주문이 접수되면 그림 사진 보내는 곳을 안내해 드려요.</p>
       </div>
 
       <div class="order-card">
-        <p class="sel-note"><span>신청 상품 · <b>아이 그림 심리 리포트</b></span><span class="sel-price">29,000원</span></p>
+        <p class="sel-note"><span>신청 상품 · <b>아이 그림 심리 리포트</b><span class="sel-sub">오픈 특가 · 35% OFF · 선착순 20명</span></span><span class="sel-price"><s>정가 45,000원</s>29,000원</span></p>
 
         <form class="form" id="orderForm" novalidate>
           <p class="form-alert" id="formAlert" role="alert" hidden>입력하지 않았거나 형식이 맞지 않는 항목이 있어요. 표시된 곳을 확인해 주세요.</p>
@@ -798,7 +1042,7 @@ select.inp{
 
           <div class="field">
             <label class="lbl" for="drawing">어떤 그림으로 볼까요? <span style="font-weight:500;color:var(--muted)">(선택)</span>
-              <span class="hint">아이에게 그려 보게 할 그림이에요. 고른 그림에 다른 그림을 하나 더해 2~4장을 함께 보내 주셔도 좋아요.</span>
+              <span class="hint">아이에게 그려 보게 할 그림이에요. 더 정확한 리포트를 위해 고른 그림에 다른 그림을 하나 더해 2~4장을 함께 보내 주시면 좋아요.</span>
             </label>
             <select class="inp" id="drawing" name="drawing">
               <option value="">아직 못 정했어요 — 그린 그림 그대로 보내기</option>
@@ -854,9 +1098,9 @@ select.inp{
           <div class="form-pay">
             <button class="btn btn-kakao" type="button" id="payBtn2">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.4c-4.9 0-8.9 3.1-8.9 7 0 2.4 1.6 4.6 4 5.9-.2.8-.8 2.2-.9 2.5-.1.4.2.5.5.3.4-.2 2.7-1.6 3.4-2 .6.1 1.3.2 1.9.2 4.9 0 8.9-3.1 8.9-7s-4-6.9-8.9-6.9z" fill="#2A1E00"/></svg>
-              카카오페이로 신청하기 · 29,000원
+              카카오페이로 신청하기 · 오픈 특가 29,000원
             </button>
-            <p class="form-fine">결제 확인 및 사진 수신 후 24시간 이내 제작·발송됩니다.</p>
+            <p class="form-fine">결제 확인 및 사진 수신 후 24시간 이내 제작·발송됩니다. 리포트 발송 후 궁금한 점 1가지 추가 질문 답변도 함께 드려요.</p>
           </div>
         </form>
       </div>
@@ -873,11 +1117,11 @@ select.inp{
       <div class="faq">
         <details>
           <summary><span class="q">Q</span>어떤 그림을 보내면 되나요?<span class="pm" aria-hidden="true"></span></summary>
-          <p class="a">그림 한 장만으로 단정하지 않아요. 위의 다섯 가지(자유화 · HTP · 빗속의 사람 · 동적 가족화 · 동적 학교화) 중에서 <b>2~4장</b>을 골라 그려 보내 주시면 가장 좋아요. 예를 들어 <b>HTP(집·나무·사람)</b>와 <b>빗속의 사람(PITR)</b>을 함께 보내면 가정에서의 안정감과 새 환경 앞에서의 긴장·대처 자원을 나란히 읽을 수 있어요. 이미 그린 그림이 있으면 그대로 보내 주셔도 됩니다. 종류를 잘 모르겠으면 신청서에서 ‘아직 못 정했어요’를 골라 주세요. 그림의 특징을 보고 상담사가 맞춰 읽어 드려요.</p>
+          <p class="a">위의 다섯 가지(자유화 · HTP · 빗속의 사람 · 동적 가족화 · 동적 학교화) 중에서 <b>2~4장</b>을 골라 그려 보내 주시면 가장 좋아요. 예를 들어 <b>HTP(집·나무·사람)</b>와 <b>빗속의 사람(PITR)</b>을 함께 보내면 가정에서의 안정감과 새 환경 앞에서의 긴장·대처 자원을 나란히 읽을 수 있어요. 이미 그린 그림이 있으면 그대로 보내 주셔도 됩니다. 종류를 잘 모르겠으면 신청서에서 ‘아직 못 정했어요’를 골라 주세요. 그림의 특징을 보고 상담사가 맞춰 읽어 드려요.</p>
         </details>
         <details>
-          <summary><span class="q">Q</span>그림은 몇 장이 좋나요? 한 장이면 부족한가요?<span class="pm" aria-hidden="true"></span></summary>
-          <p class="a">그림 한 장만으로 아이의 상태를 단정하지 않아요. <b>2~4장</b>이 가장 좋고, HTP와 빗속의 사람처럼 서로 다른 그림을 함께 보내 주시면 반복되는 신호와 상황에 따라 달라지는 모습을 비교할 수 있어요. 그림을 한 장밖에 보내지 못하시는 상황이라면 한 장이라도 소중히 읽어 드리지만, 그때는 신청서의 <b>평소 모습 체크</b>와 궁금한 점을 함께 적어 주시면 큰 도움이 돼요.</p>
+          <summary><span class="q">Q</span>그림은 몇 장 보내면 좋나요?<span class="pm" aria-hidden="true"></span></summary>
+          <p class="a"><b>2~4장</b>이 가장 좋아요. HTP와 빗속의 사람처럼 서로 다른 그림을 함께 보내 주시면 반복되는 신호와 상황에 따라 달라지는 모습을 비교할 수 있어요. 한 장만 보내셔도 정성껏 읽어 드리며, 이때는 신청서의 <b>평소 모습 체크</b>와 궁금한 점을 함께 적어 주시면 큰 도움이 돼요.</p>
         </details>
         <details>
           <summary><span class="q">Q</span>아직 입학 전인데, 어떤 그림이 좋을까요?<span class="pm" aria-hidden="true"></span></summary>
@@ -901,18 +1145,26 @@ select.inp{
         </details>
         <details>
           <summary><span class="q">Q</span>진단이나 심리검사인가요?<span class="pm" aria-hidden="true"></span></summary>
-          <p class="a">아니요. 상담 현장에서 쓰는 <b>그림투사검사(자유화·HTP·PITR·KFD·KSD)의 관찰 관점</b>으로 필압·선·공간 배치·크기·생략·대처 자원을 정성껏 읽어 드리는 <b>참고 자료</b>예요. 그림 한 장만으로 단정하지 않고, 여러 장의 흐름과 부모님이 지켜본 평소 모습을 함께 봅니다. 표준화된 심리검사나 의학적 진단을 대신하지 않으며, 아이가 직접 한 말과 평소의 모습이 언제나 더 중요합니다. 마음이 무겁게 느껴지면 전문기관 상담을 함께 권해요.</p>
+          <p class="a">아니요. 상담 현장에서 쓰는 <b>그림투사검사(자유화·HTP·PITR·KFD·KSD)의 관찰 관점</b>으로 필압·선·공간 배치·크기·생략·대처 자원을 정성껏 읽어 드리는 <b>참고 자료</b>예요. 그림에서 보이는 신호를 부모님이 지켜본 평소 모습과 함께 봅니다. 표준화된 심리검사나 의학적 진단을 대신하지 않으며, 아이가 직접 한 말과 평소의 모습이 언제나 더 중요합니다. 마음이 무겁게 느껴지면 전문기관 상담을 함께 권해요.</p>
         </details>
         <details>
           <summary><span class="q">Q</span>환불이 되나요?<span class="pm" aria-hidden="true"></span></summary>
           <p class="a">주문 후 개인 맞춤으로 제작되는 디지털 콘텐츠예요. 사진을 받고 제작을 시작하기 전까지는 취소할 수 있지만, 제작이 시작된 뒤에는 환불이 어려워요. 결제 전 궁금한 점은 먼저 문의해 주세요.</p>
+        </details>
+        <details>
+          <summary><span class="q">Q</span>리포트를 받은 뒤 궁금한 점이 생기면 물어봐도 되나요?<span class="pm" aria-hidden="true"></span></summary>
+          <p class="a">네. 리포트 발송 후 궁금한 점 <b>1가지</b>에 대해 이메일(<b>bkiczg@naver.com</b>) 또는 인스타그램 <b>@maeum_yunseul</b> DM으로 추가 답변해 드려요. 리포트에 포함된 혜택이라 따로 비용을 내지 않으셔도 돼요.</p>
+        </details>
+        <details>
+          <summary><span class="q">Q</span>오픈 특가는 언제까지인가요?<span class="pm" aria-hidden="true"></span></summary>
+          <p class="a">오픈 특가 <b>29,000원</b>(정가 45,000원)은 <b>선착순 20명</b>에게 적용돼요. 신청이 마감되면 정가 45,000원으로 진행돼요.</p>
         </details>
       </div>
 
       <div class="notice">
         <h3>환불 및 안내</h3>
         <p><b>환불 규정</b> — 본 상품은 주문 후 개인 맞춤으로 제작되는 디지털 콘텐츠입니다. 제작 착수 전(사진 수신 후 1시간 이내)에는 취소가 가능하며, 제작이 시작된 이후에는 「전자상거래 등에서의 소비자보호에 관한 법률」 제17조 제2항에 따라 청약철회가 제한됩니다.</p>
-        <p><b>안내의 한계</b> — 리포트는 아이의 그림 여러 장과 부모님이 지켜본 평소 모습을 그림투사검사의 관점에서 함께 들여다보는 참고 자료입니다. 표준화된 심리검사·의학적 진단·법률 판단을 대신하지 않으며, 리포트를 바탕으로 한 결정과 결과의 책임은 이용자에게 있습니다.</p>
+        <p><b>안내의 한계</b> — 리포트는 아이의 그림과 부모님이 지켜본 평소 모습을 그림투사검사의 관점에서 함께 들여다보는 참고 자료입니다. 표준화된 심리검사·의학적 진단·법률 판단을 대신하지 않으며, 리포트를 바탕으로 한 결정과 결과의 책임은 이용자에게 있습니다.</p>
         <p><b>개인정보</b> — 신청자 성함, 아이 이름·나이, 이메일, 그림 사진, 평소 모습 체크 항목은 리포트 제작·발송 목적으로만 사용하고 발송 후 30일 이내 파기합니다. 제3자 제공 및 위탁은 하지 않습니다.</p>
       </div>
     </div>
@@ -922,7 +1174,7 @@ select.inp{
   <section class="final">
     <div class="wrap">
       <h2>우리 아이 그림,<br>평소 모습과 함께 제대로 읽어 볼까요?</h2>
-      <p>아이 그림 심리 리포트 · 29,000원 · 1:1 맞춤 PDF</p>
+      <p>아이 그림 심리 리포트 · 오픈 특가 29,000원 (정가 45,000원)<br>1:1 맞춤 PDF · 추가 질문 1회 답변 포함</p>
       <a href="#order" class="btn btn-primary" data-scroll="order">지금 신청하기 <span class="arrow" aria-hidden="true">→</span></a>
     </div>
   </section>
@@ -942,7 +1194,7 @@ select.inp{
 <!-- BOTTOM BAR -->
 <div class="bottombar" id="bottombar">
   <div class="bb-inner">
-    <div class="bb-price"><span>결제 금액</span><b>29,000원</b></div>
+    <div class="bb-price"><span>오픈 특가 <s>45,000원</s></span><b>29,000원</b></div>
     <button class="bb-btn" type="button" id="payBtn">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.4c-4.9 0-8.9 3.1-8.9 7 0 2.4 1.6 4.6 4 5.9-.2.8-.8 2.2-.9 2.5-.1.4.2.5.5.3.4-.2 2.7-1.6 3.4-2 .6.1 1.3.2 1.9.2 4.9 0 8.9-3.1 8.9-7s-4-6.9-8.9-6.9z" fill="#2A1E00"/></svg>
       카카오페이로 신청하기
@@ -967,6 +1219,14 @@ select.inp{
       </div>
 
       <div class="summary">
+        <div class="srow">
+          <span class="k">정가</span>
+          <span class="v s-old">45,000원</span>
+        </div>
+        <div class="srow">
+          <span class="k">오픈 특가 할인</span>
+          <span class="v s-sale">−16,000원 (35% OFF · 선착순 20명)</span>
+        </div>
         <div class="srow total">
           <span class="k">결제 금액</span>
           <span class="v" id="sAmount">29,000원</span>
@@ -974,6 +1234,10 @@ select.inp{
         <div class="srow">
           <span class="k">상품</span>
           <span class="v" id="sProduct">아이 그림 심리 리포트</span>
+        </div>
+        <div class="srow">
+          <span class="k">추가 혜택</span>
+          <span class="v">궁금한 점 1가지 추가 질문 답변</span>
         </div>
         <div class="srow">
           <span class="k">신청자</span>
@@ -1002,7 +1266,7 @@ select.inp{
       </div>
 
       <a class="kp-btn" href="https://qr.kakaopay.com/281006011126895072008871" target="_blank" rel="noopener" id="payLinkBtn">카카오페이로 송금 결제하기</a>
-      <p class="kp-note">위 버튼을 누르면 카카오페이 송금 화면으로 연결돼요. 29,000원을 송금한 뒤 [주문 접수 완료]를 눌러 주세요.</p>
+      <p class="kp-note">위 버튼을 누르면 카카오페이 송금 화면으로 연결돼요. 오픈 특가 29,000원(정가 45,000원)을 송금한 뒤 [주문 접수 완료]를 눌러 주세요.</p>
       <button class="kp-btn secondary" type="button" id="doneBtn">주문 접수 완료하기</button>
       <button class="kp-sub" type="button" data-close>닫기</button>
     </div>
@@ -1020,6 +1284,7 @@ select.inp{
         <div class="srow"><span class="k">그림 종류</span><span class="v" id="dDrawing">—</span></div>
         <div class="srow"><span class="k">평소 모습</span><span class="v" id="dMood">—</span></div>
         <div class="srow"><span class="k">결제 금액</span><span class="v" id="dAmount">—</span></div>
+        <div class="srow"><span class="k">추가 혜택</span><span class="v">궁금한 점 1가지 추가 질문 답변</span></div>
       </div>
       <div class="done-box">
         <b>그림 사진 보내실 곳</b>
@@ -1050,6 +1315,23 @@ select.inp{
       if(!t) return;
       e.preventDefault();
       t.scrollIntoView({ behavior:'smooth', block:'start' });
+    });
+  });
+
+  /* ---------- sample report tabs ---------- */
+  var sampleTabs = $$('.sample-tab');
+  var samplePages = $$('.spage');
+  sampleTabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      var idx = tab.getAttribute('data-page');
+      sampleTabs.forEach(function(t){
+        var on = (t === tab);
+        t.classList.toggle('is-on', on);
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+      samplePages.forEach(function(p){
+        p.classList.toggle('is-on', p.getAttribute('data-page') === idx);
+      });
     });
   });
 
