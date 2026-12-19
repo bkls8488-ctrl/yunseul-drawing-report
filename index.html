@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#F6EFE3">
 <title>아이 그림 심리 리포트 · 마음윤슬</title>
-<meta name="description" content="아이 그림 한 장으로 만나는 우리 아이의 마음 신호. 그림투사검사(자유화·HTP·빗속의 사람·동적 가족화·동적 학교화) 관점으로 필압·선·공간 배치·대처 자원을 읽고, 엄마·아빠가 건넬 한 마디와 놀이 팁까지 담은 1:1 맞춤 PDF 리포트 · 29,000원.">
+<meta name="description" content="아이 그림 2~4장과 부모님이 보는 평소 모습을 함께 읽는 1:1 그림 심리 리포트. 그림투사검사(자유화·HTP·빗속의 사람·동적 가족화·동적 학교화) 관점으로 필압·선·공간 배치·대처 자원을 읽고, 엄마·아빠가 건넬 한 마디와 놀이 팁까지 담은 1:1 맞춤 PDF 리포트 · 29,000원.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="아이 그림 심리 리포트 · 마음윤슬">
-<meta property="og:description" content="아이 그림 한 장으로 만나는 우리 아이의 마음 신호. 그림투사검사 관점의 1:1 맞춤 PDF 리포트 · 29,000원">
+<meta property="og:description" content="아이 그림 여러 장(2~4장)과 부모님이 보는 평소 모습을 함께 보는 그림투사검사 관점의 1:1 맞춤 PDF 리포트 · 29,000원">
 <meta property="og:url" content="https://bkls8488-ctrl.github.io/yunseul-drawing-report/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23F6EFE3' stroke='%236F8367' stroke-width='3'/%3E%3Cpath d='M14 30c6-6 12-6 18 0s12 6 18 0M14 40c6-6 12-6 18 0s12 6 18 0' fill='none' stroke='%236F8367' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -333,16 +333,25 @@ select.inp{
 .age-row .age-unit{font-size:14px;color:var(--ink-2);font-weight:600}
 .field.consent{margin-bottom:16px}
 .check{display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.65;color:var(--ink-2);cursor:pointer;word-break:keep-all}
-.check input{
+.check input,.mood input{
   -webkit-appearance:none;appearance:none;width:21px;height:21px;flex:0 0 auto;margin:1px 0 0;
   border:1.5px solid #C9BBA5;border-radius:6px;background:#FFFDF8;position:relative;cursor:pointer;
 }
-.check input:checked{background:var(--sage);border-color:var(--sage)}
-.check input:checked::after{
+.check input:checked,.mood input:checked{background:var(--sage);border-color:var(--sage)}
+.check input:checked::after,.mood input:checked::after{
   content:"";position:absolute;left:6px;top:2px;width:5px;height:10px;
   border:solid #fff;border-width:0 2px 2px 0;transform:rotate(42deg);
 }
 .field.bad .check input{border-color:var(--terra)}
+.mood-list{display:flex;flex-direction:column;gap:8px}
+.mood{
+  display:flex;gap:10px;align-items:flex-start;padding:11px 13px;
+  border:1px solid #D9CCB8;border-radius:12px;background:#FFFDF8;
+  font-size:13.5px;line-height:1.55;color:var(--ink-2);letter-spacing:-0.012em;
+  cursor:pointer;word-break:keep-all;transition:border-color .15s ease,background .15s ease,color .15s ease;
+}
+.mood span{padding-top:1px}
+.mood:has(input:checked){background:var(--sage-soft);border-color:rgba(111,131,103,.6);color:var(--ink);font-weight:600}
 .fine{margin-top:9px;font-size:12px;color:var(--muted);background:#F8F1E5;border-radius:10px;padding:9px 12px;line-height:1.6}
 .fine summary{cursor:pointer;font-weight:600;color:var(--ink-2)}
 .fine p{margin:8px 0 0;line-height:1.68;word-break:keep-all}
@@ -478,15 +487,15 @@ select.inp{
   <section class="hero">
     <div class="wrap">
       <div class="hero-inner">
-        <p class="badge"><span class="dot" aria-hidden="true"></span>그림투사검사 관점 · 1:1 맞춤 리포트</p>
+        <p class="badge"><span class="dot" aria-hidden="true"></span>그림 2~4장 + 평소 모습 · 1:1 맞춤 리포트</p>
         <h1>
-          <span class="t-soft">아이 그림 한 장으로</span><br>
-          만나는 우리 아이의<br>
+          <span class="t-soft">아이 그림 여러 장,</span><br>
+          평소 모습과 함께<br>
           <span class="t-accent">마음 신호
             <svg class="underline" viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path d="M3 8C40 2 70 11 104 6S170 2 197 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
-          </span>
+          </span>를 읽어요
         </h1>
-        <p class="hero-sub">말로 다 못 하는 마음은, 그림에 먼저 남아요.<br>상담 현장의 그림투사검사 관점으로 필압·선·배치·대처 자원을 읽고,<br>오늘 밤 건넬 한 마디까지 담아 드려요.</p>
+        <p class="hero-sub">말로 다 못 하는 마음은, 그림에 먼저 남아요.<br>그림 한 장만으로 단정하지 않고, 아이 그림 2~4장의 흐름과<br>부모님이 지켜본 평소 모습을 함께 살펴요.<br>상담 현장의 그림투사검사 관점으로 필압·선·배치·대처 자원을 읽고,<br>오늘 밤 건넬 한 마디까지 담아 드려요.</p>
 
         <div class="hero-cta">
           <div class="cta-top">
@@ -497,7 +506,7 @@ select.inp{
             <div class="cta-price"><b>29,000</b><span>원</span></div>
           </div>
           <a class="btn btn-primary" href="#order" data-scroll="order">지금 신청하기 <span class="arrow" aria-hidden="true">→</span></a>
-          <p class="cta-fine">신청서 작성 → 카카오페이 29,000원 입금 → 그림 1~3장 전송</p>
+          <p class="cta-fine">신청서 작성 → 카카오페이 29,000원 입금 → 그림 2~4장 전송</p>
         </div>
       </div>
     </div>
@@ -506,8 +515,8 @@ select.inp{
   <!-- RIBBON -->
   <div class="ribbon" aria-label="리포트에 담기는 내용 요약">
     <div class="ribbon-inner">
-      <span>필압 · 선 · 공간 배치 신호</span>
-      <span>검사별 임상 초점 · 지금 원하는 것</span>
+      <span>그림 2~4장의 흐름 · 배치 신호</span>
+      <span>평소 모습과 맞춰 보는 마음 신호</span>
       <span>건넬 한 마디 &amp; 놀이 팁</span>
     </div>
   </div>
@@ -518,7 +527,7 @@ select.inp{
       <div class="sec-head">
         <div class="sec-meta"><span class="sec-no">01</span><span>For Parents</span></div>
         <h2>이런 부모님께 추천해요</h2>
-        <p class="sec-sub">그림은 아이가 가진 말 중에서 가장 솔직한 쪽이에요. 이런 순간에 꺼내 보시면 좋아요.</p>
+        <p class="sec-sub">그림은 아이가 가진 말 중에서 가장 솔직한 쪽이에요. 한 장의 느낌만으로 서두르지 않고, 여러 장과 평소 모습을 함께 보며 이런 순간에 꺼내 보시면 좋아요.</p>
       </div>
       <div class="reco-list">
         <div class="reco">
@@ -571,7 +580,7 @@ select.inp{
       <div class="sec-head">
         <div class="sec-meta"><span class="sec-no">02</span><span>Drawing Types</span></div>
         <h2>어떤 그림으로 볼까요?</h2>
-        <p class="sec-sub">그림마다 아이의 마음을 비추는 창이 달라요. 상담 현장에서 쓰는 그림투사검사 관점으로, 아이의 시기와 지금 궁금한 것에 맞는 그림을 골라 보세요.</p>
+        <p class="sec-sub">그림마다 아이의 마음을 비추는 창이 달라요. 상담 현장에서 쓰는 그림투사검사 관점으로, 아이의 시기와 궁금한 것에 맞는 그림을 2~4장 골라 함께 보내 주세요.</p>
       </div>
 
       <div class="dtype-list">
@@ -627,7 +636,7 @@ select.inp{
         </article>
       </div>
 
-      <p class="report-note">어떤 그림을 골라야 할지 모르겠다면, 아이가 최근에 그린 그림 1~3장을 그대로 보내 주세요.<br>그림의 특징을 보고 상담사가 맞춰 읽어 드려요.</p>
+      <p class="report-note">어떤 그림을 골라야 할지 모르겠다면, 아이가 최근에 그린 그림 2~4장을 그대로 보내 주세요.<br>HTP와 빗속의 사람처럼 서로 다른 그림을 함께 보내면 더 좋아요. 그림의 특징을 보고 상담사가 맞춰 읽어 드려요.</p>
     </div>
   </section>
 
@@ -637,7 +646,7 @@ select.inp{
       <div class="sec-head">
         <div class="sec-meta"><span class="sec-no">03</span><span>In the Report</span></div>
         <h2>리포트에 담기는 내용</h2>
-        <p class="sec-sub">그림투사검사에서 보는 관찰 포인트를, 엄마·아빠가 바로 알아볼 수 있는 말로 풀어 씁니다.</p>
+        <p class="sec-sub">그림투사검사에서 보는 관찰 포인트를, 엄마·아빠가 바로 알아볼 수 있는 말로 풀어 씁니다. 그림 여러 장에서 반복되는 신호와 평소 모습을 겹쳐 읽어요.</p>
       </div>
 
       <div class="rblock">
@@ -654,7 +663,7 @@ select.inp{
           <span class="rblock-no">02</span>
           <h3>검사 그림의 초점 — 아이가 보낸 신호</h3>
         </div>
-        <p>HTP라면 집의 안정감, 나무의 성장 에너지, 사람의 자기상과 대인관계를 읽어요. 빗속의 사람이라면 비(스트레스)의 크기와 우산·비옷·피난처 같은 대처 자원을 살펴요. 가족화에서는 정서적 거리와 역할, 학교화에서는 학교·선생님·또래 사이의 적응과 긴장을 봐요. 자유화라면 지금 아이가 끌려 있는 감정과 관심사부터요.</p>
+        <p>HTP라면 집의 안정감, 나무의 성장 에너지, 사람의 자기상과 대인관계를 읽어요. 빗속의 사람이라면 비(스트레스)의 크기와 우산·비옷·피난처 같은 대처 자원을 살펴요. 가족화에서는 정서적 거리와 역할, 학교화에서는 학교·선생님·또래 사이의 적응과 긴장을 봐요. 자유화라면 지금 아이가 끌려 있는 감정과 관심사부터요. 그림이 여러 장이면 검사마다 다른 창으로 보이는 신호를 나란히 놓고, 반복해서 나타나는 결인지 장면에 따라 달라지는 결인지 비교해서 읽어요.</p>
         <div class="chips"><span class="chip">가정 내 안정감</span><span class="chip">성장 에너지 · 자기상</span><span class="chip">스트레스와 대처 자원</span><span class="chip">가족 거리와 역할</span><span class="chip">학교 적응</span></div>
       </div>
 
@@ -676,16 +685,26 @@ select.inp{
         <div class="chips"><span class="chip">오늘 건넬 한 마디</span><span class="chip">그림에서 시작하는 질문</span><span class="chip">바꿔 말해 보기</span><span class="chip">집에서 해볼 놀이 2가지</span></div>
       </div>
 
+      <div class="rblock terra">
+        <div class="rblock-head">
+          <span class="rblock-no">05</span>
+          <h3>그림과 평소 모습을 맞춰 읽기</h3>
+        </div>
+        <p>그림에서 보인 신호가 신청서에 체크·메모해 주신 <b>평소 모습</b>(낯선 곳에서의 긴장, 분리 불안, 또래 관계의 조심스러움, 잠자리 예민함 등)과 어떻게 이어지는지 짚어 드려요. 그림 한 장만으로 단정하지 않고, 여러 장의 흐름과 일상 행동을 함께 봅니다. 그림과 평소 모습이 서로 다르게 느껴질 때는 그 간극이 무엇을 말하는지도 함께 살펴요.</p>
+        <div class="chips"><span class="chip">그림 신호와 일상 행동 대조</span><span class="chip">일상에서 이미 쓰고 있는 강점</span><span class="chip">집에서 지켜볼 한 가지</span></div>
+      </div>
+
       <div class="paper-wrap">
         <div class="paper" aria-label="리포트 미리보기 예시">
           <div class="paper-top">REPORT · 미리보기</div>
-          <div class="paper-title">○○이의 그림 한 장</div>
+          <div class="paper-title">○○이의 그림 여러 장</div>
           <div class="paper-dots" aria-hidden="true">
             <i style="background:#B9643F"></i><i style="background:#D8A64B"></i><i style="background:#6F8367"></i><i style="background:#7C97A6"></i><i style="background:#8A6A4F"></i>
           </div>
           <ul class="paper-list">
             <li><span>필압 · 선 · 배치에서 보이는 신호</span></li>
-            <li><span>검사 그림의 초점과 마음 신호</span></li>
+            <li><span>검사 그림별 초점과 마음 신호</span></li>
+            <li><span>그림 여러 장의 흐름 · 평소 모습과 맞춰 보기</span></li>
             <li><span>아이가 지금 가장 원하는 것</span></li>
             <li><span>오늘 건넬 한 마디</span></li>
             <li><span>그림에서 시작하는 질문 · 놀이</span></li>
@@ -693,7 +712,7 @@ select.inp{
           <div class="paper-foot">마음윤슬 · 1:1 맞춤 PDF 리포트</div>
         </div>
       </div>
-      <p class="report-note">이 리포트는 표준화된 심리검사나 의학적 진단이 아니에요.<br>상담 현장에서 쓰는 그림투사검사의 관점으로, 한 장의 그림을 함께 들여다보는 다정한 참고서예요.</p>
+      <p class="report-note">이 리포트는 표준화된 심리검사나 의학적 진단이 아니에요.<br>그림 한 장만으로 단정하지 않고, 여러 장의 흐름과 부모님이 지켜본 일상 행동을 함께 보며 읽는 다정한 참고서예요.</p>
     </div>
   </section>
 
@@ -710,14 +729,14 @@ select.inp{
           <span class="step-no">01</span>
           <div class="step-body">
             <b>신청서 작성 &amp; 29,000원 카카오페이 입금</b>
-            <p>아래 신청서를 적어 주시고, 카카오페이로 29,000원을 송금해 주세요.</p>
+            <p>아래 신청서를 적어 주시고, 카카오페이로 29,000원을 송금해 주세요. 평소 모습 체크는 선택이지만, 해당하는 것을 골라 주시면 그림과 함께 읽어 드려요.</p>
           </div>
         </li>
         <li class="step">
           <span class="step-no">02</span>
           <div class="step-body">
-            <b>그림 사진 1~3장 전송</b>
-            <p>신청서에서 고른 그림 종류에 맞춰 그린 그림을 찍어 보내 주세요. 얼굴·이름·학교 이름이 보이면 가려서 찍어 주세요.</p>
+            <b>그림 사진 2~4장 전송</b>
+            <p>신청서에서 고른 그림 종류에 맞춰 그린 그림을 2~4장 찍어 보내 주세요. 예를 들어 <b>HTP(집·나무·사람)</b>와 <b>빗속의 사람(PITR)</b>을 함께 보내 주시면 좋아요. 얼굴·이름·학교 이름이 보이면 가려서 찍어 주세요.</p>
             <div class="link-chips">
               <a class="link-chip" href="mailto:bkiczg@naver.com">✉ bkiczg@naver.com</a>
               <a class="link-chip" href="https://www.instagram.com/maeum_yunseul/" target="_blank" rel="noopener">@maeum_yunseul DM</a>
@@ -741,7 +760,7 @@ select.inp{
       <div class="sec-head">
         <div class="sec-meta"><span class="sec-no">05</span><span>Order</span></div>
         <h2>신청서 작성</h2>
-        <p class="sec-sub">아래 정보를 적어 주시고 카카오페이로 29,000원을 입금해 주세요. 주문이 접수되면 그림 사진 보내는 곳을 안내해 드려요.</p>
+        <p class="sec-sub">아래 정보를 적어 주시고 카카오페이로 29,000원을 입금해 주세요. <b>평소 모습 체크</b>는 선택이라 해당하는 것만 여러 개 골라 주시면 돼요. 주문이 접수되면 그림 사진 보내는 곳을 안내해 드려요.</p>
       </div>
 
       <div class="order-card">
@@ -779,7 +798,7 @@ select.inp{
 
           <div class="field">
             <label class="lbl" for="drawing">어떤 그림으로 볼까요? <span style="font-weight:500;color:var(--muted)">(선택)</span>
-              <span class="hint">아이에게 그려 보게 할 그림이에요. 이미 그린 그림이 있으면 그대로 보내 주셔도 돼요.</span>
+              <span class="hint">아이에게 그려 보게 할 그림이에요. 고른 그림에 다른 그림을 하나 더해 2~4장을 함께 보내 주셔도 좋아요.</span>
             </label>
             <select class="inp" id="drawing" name="drawing">
               <option value="">아직 못 정했어요 — 그린 그림 그대로 보내기</option>
@@ -793,9 +812,24 @@ select.inp{
             <p class="draw-warn" id="drawWarn" hidden>동적 학교화(KSD)는 입학 후·초등 재학생에게 가장 잘 맞아요. 아직 입학 전이라면 <b>빗속의 사람(PITR)</b>이나 <b>HTP</b>를 추천해요.</p>
           </div>
 
+          <div class="field" id="moodField">
+            <label class="lbl" id="moodLabel">평소 모습 체크 <span style="font-weight:500;color:var(--muted)">(선택 · 여러 개 체크)</span>
+              <span class="hint">해당하는 것이 있으면 모두 체크해 주세요. 그림에서 보이는 신호를 부모님이 보는 평소 모습과 맞춰 읽는 데 큰 도움이 돼요.</span>
+            </label>
+            <div class="mood-list" role="group" aria-labelledby="moodLabel">
+              <label class="mood"><input type="checkbox" name="평소모습" value="낯선 장소·새 모임에서 긴장하거나 머뭇거림"><span>낯선 장소·새 모임에서 긴장하거나 머뭇거림</span></label>
+              <label class="mood"><input type="checkbox" name="평소모습" value="엄마·아빠와 떨어질 때 불안해함"><span>엄마·아빠와 떨어질 때 불안해함</span></label>
+              <label class="mood"><input type="checkbox" name="평소모습" value="또래 관계·단체 활동에서 조심스러움"><span>또래 관계·단체 활동에서 조심스러움</span></label>
+              <label class="mood"><input type="checkbox" name="평소모습" value="감정 표현이 적고 혼자 참는 편"><span>감정 표현이 적고 혼자 참는 편</span></label>
+              <label class="mood"><input type="checkbox" name="평소모습" value="잘 때 예민하거나 뒤척임"><span>잘 때 예민하거나 뒤척임</span></label>
+              <label class="mood"><input type="checkbox" name="평소모습" value="사소한 실수에도 쉽게 포기하거나 눈물"><span>사소한 실수에도 쉽게 포기하거나 눈물</span></label>
+            </div>
+            <p class="hint" style="margin-top:8px">해당하는 것이 없거나 잘 모르겠으면 비워 두셔도 괜찮아요.</p>
+          </div>
+
           <div class="field">
             <label class="lbl" for="note">지금 아이에게 궁금한 점 <span style="font-weight:500;color:var(--muted)">(선택)</span>
-              <span class="hint">그림을 그린 상황이나 요즘 마음이 쓰이는 일을 한 줄로 적어 주시면 더 정확해져요.</span>
+              <span class="hint">그림을 그린 상황이나 요즘 마음이 쓰이는 일을 한 줄로 적어 주시면 평소 모습 체크와 함께 더 정확해져요.</span>
             </label>
             <input class="inp" id="note" name="note" type="text" maxlength="80" placeholder="예: 동생이 생긴 뒤부터요 / 새 학교에 간 뒤로요">
           </div>
@@ -812,7 +846,7 @@ select.inp{
             <label class="check"><input type="checkbox" id="consent"><span>주문 제작 콘텐츠의 <b>환불 불가</b> 규정과 <b>개인정보 수집 및 이용</b>에 동의합니다. (필수)</span></label>
             <details class="fine">
               <summary>수집 항목 · 보유기간 보기</summary>
-              <p>수집 항목: 신청자 성함, 아이 이름·나이, 이메일, 그림 사진 / 수집 목적: 그림 심리 리포트 제작 및 발송 / 보유 기간: 발송 후 30일 이내 파기 / 동의를 거부할 수 있으나, 이 경우 주문이 어렵습니다.</p>
+              <p>수집 항목: 신청자 성함, 아이 이름·나이, 이메일, 그림 사진, 평소 모습 체크 항목 / 수집 목적: 그림 심리 리포트 제작 및 발송 / 보유 기간: 발송 후 30일 이내 파기 / 동의를 거부할 수 있으나, 이 경우 주문이 어렵습니다.</p>
             </details>
             <p class="err">동의해 주셔야 주문을 진행할 수 있어요.</p>
           </div>
@@ -839,11 +873,15 @@ select.inp{
       <div class="faq">
         <details>
           <summary><span class="q">Q</span>어떤 그림을 보내면 되나요?<span class="pm" aria-hidden="true"></span></summary>
-          <p class="a">아이가 자유롭게 그린 그림이면 무엇이든 좋아요. 위의 다섯 가지(자유화 · HTP · 빗속의 사람 · 동적 가족화 · 동적 학교화) 중 하나를 골라 그려 보내 주셔도 되고, 이미 그린 그림 <b>1~3장</b>을 그대로 보내 주셔도 됩니다. 종류를 잘 모르겠으면 신청서에서 ‘아직 못 정했어요’를 골라 주세요. 그림의 특징을 보고 상담사가 맞춰 읽어 드려요.</p>
+          <p class="a">그림 한 장만으로 단정하지 않아요. 위의 다섯 가지(자유화 · HTP · 빗속의 사람 · 동적 가족화 · 동적 학교화) 중에서 <b>2~4장</b>을 골라 그려 보내 주시면 가장 좋아요. 예를 들어 <b>HTP(집·나무·사람)</b>와 <b>빗속의 사람(PITR)</b>을 함께 보내면 가정에서의 안정감과 새 환경 앞에서의 긴장·대처 자원을 나란히 읽을 수 있어요. 이미 그린 그림이 있으면 그대로 보내 주셔도 됩니다. 종류를 잘 모르겠으면 신청서에서 ‘아직 못 정했어요’를 골라 주세요. 그림의 특징을 보고 상담사가 맞춰 읽어 드려요.</p>
+        </details>
+        <details>
+          <summary><span class="q">Q</span>그림은 몇 장이 좋나요? 한 장이면 부족한가요?<span class="pm" aria-hidden="true"></span></summary>
+          <p class="a">그림 한 장만으로 아이의 상태를 단정하지 않아요. <b>2~4장</b>이 가장 좋고, HTP와 빗속의 사람처럼 서로 다른 그림을 함께 보내 주시면 반복되는 신호와 상황에 따라 달라지는 모습을 비교할 수 있어요. 그림을 한 장밖에 보내지 못하시는 상황이라면 한 장이라도 소중히 읽어 드리지만, 그때는 신청서의 <b>평소 모습 체크</b>와 궁금한 점을 함께 적어 주시면 큰 도움이 돼요.</p>
         </details>
         <details>
           <summary><span class="q">Q</span>아직 입학 전인데, 어떤 그림이 좋을까요?<span class="pm" aria-hidden="true"></span></summary>
-          <p class="a">입학 전이거나 아직 학교에 다니지 않는 아이에게는 <b>빗속의 사람(PITR)</b>이나 <b>HTP(집·나무·사람)</b>, <b>자유화</b>를 추천해요. 빗속의 사람은 새로운 환경(비) 앞에서의 불안과 스스로 꺼내는 대처 자원을 보기에 좋고, HTP는 가정 안정감과 기본 정서를 함께 살펴볼 수 있어요. <b>동적 학교화(KSD)</b>는 학교에 다니는 초등 재학생에게 가장 잘 맞는 그림이에요.</p>
+          <p class="a">입학 전이거나 아직 학교에 다니지 않는 아이에게는 <b>빗속의 사람(PITR)</b>이나 <b>HTP(집·나무·사람)</b>, <b>자유화</b>를 추천해요. 빗속의 사람은 새로운 환경(비) 앞에서의 불안과 스스로 꺼내는 대처 자원을 보기에 좋고, HTP는 가정 안정감과 기본 정서를 함께 살펴볼 수 있어요. 입학 전이라면 <b>HTP와 빗속의 사람을 함께</b> 그려 보내 주시면 기본 정서와 새 환경 앞에서의 반응을 나란히 볼 수 있어요. <b>동적 학교화(KSD)</b>는 학교에 다니는 초등 재학생에게 가장 잘 맞는 그림이에요.</p>
         </details>
         <details>
           <summary><span class="q">Q</span>아이에게 어떻게 그려 달라고 하나요?<span class="pm" aria-hidden="true"></span></summary>
@@ -851,7 +889,7 @@ select.inp{
         </details>
         <details>
           <summary><span class="q">Q</span>그림 사진은 어떻게 보내나요?<span class="pm" aria-hidden="true"></span></summary>
-          <p class="a">주문 접수 후 <b>bkiczg@naver.com</b> 또는 인스타그램 <b>@maeum_yunseul</b> DM으로 주문번호와 함께 보내 주세요. 휴대폰으로 찍은 사진 그대로 괜찮아요.</p>
+          <p class="a">주문 접수 후 <b>bkiczg@naver.com</b> 또는 인스타그램 <b>@maeum_yunseul</b> DM으로 주문번호와 함께 그림 2~4장을 보내 주세요. 휴대폰으로 찍은 사진 그대로 괜찮아요.</p>
         </details>
         <details>
           <summary><span class="q">Q</span>아이 얼굴이 나와도 되나요?<span class="pm" aria-hidden="true"></span></summary>
@@ -863,7 +901,7 @@ select.inp{
         </details>
         <details>
           <summary><span class="q">Q</span>진단이나 심리검사인가요?<span class="pm" aria-hidden="true"></span></summary>
-          <p class="a">아니요. 상담 현장에서 쓰는 <b>그림투사검사(자유화·HTP·PITR·KFD·KSD)의 관찰 관점</b>으로 필압·선·공간 배치·크기·생략·대처 자원을 정성껏 읽어 드리는 <b>참고 자료</b>예요. 표준화된 심리검사나 의학적 진단을 대신하지 않으며, 아이가 직접 한 말과 평소의 모습이 언제나 더 중요합니다. 마음이 무겁게 느껴지면 전문기관 상담을 함께 권해요.</p>
+          <p class="a">아니요. 상담 현장에서 쓰는 <b>그림투사검사(자유화·HTP·PITR·KFD·KSD)의 관찰 관점</b>으로 필압·선·공간 배치·크기·생략·대처 자원을 정성껏 읽어 드리는 <b>참고 자료</b>예요. 그림 한 장만으로 단정하지 않고, 여러 장의 흐름과 부모님이 지켜본 평소 모습을 함께 봅니다. 표준화된 심리검사나 의학적 진단을 대신하지 않으며, 아이가 직접 한 말과 평소의 모습이 언제나 더 중요합니다. 마음이 무겁게 느껴지면 전문기관 상담을 함께 권해요.</p>
         </details>
         <details>
           <summary><span class="q">Q</span>환불이 되나요?<span class="pm" aria-hidden="true"></span></summary>
@@ -874,8 +912,8 @@ select.inp{
       <div class="notice">
         <h3>환불 및 안내</h3>
         <p><b>환불 규정</b> — 본 상품은 주문 후 개인 맞춤으로 제작되는 디지털 콘텐츠입니다. 제작 착수 전(사진 수신 후 1시간 이내)에는 취소가 가능하며, 제작이 시작된 이후에는 「전자상거래 등에서의 소비자보호에 관한 법률」 제17조 제2항에 따라 청약철회가 제한됩니다.</p>
-        <p><b>안내의 한계</b> — 리포트는 한 장의 그림을 그림투사검사의 관점에서 함께 들여다보는 참고 자료입니다. 표준화된 심리검사·의학적 진단·법률 판단을 대신하지 않으며, 리포트를 바탕으로 한 결정과 결과의 책임은 이용자에게 있습니다.</p>
-        <p><b>개인정보</b> — 신청자 성함, 아이 이름·나이, 이메일, 그림 사진은 리포트 제작·발송 목적으로만 사용하고 발송 후 30일 이내 파기합니다. 제3자 제공 및 위탁은 하지 않습니다.</p>
+        <p><b>안내의 한계</b> — 리포트는 아이의 그림 여러 장과 부모님이 지켜본 평소 모습을 그림투사검사의 관점에서 함께 들여다보는 참고 자료입니다. 표준화된 심리검사·의학적 진단·법률 판단을 대신하지 않으며, 리포트를 바탕으로 한 결정과 결과의 책임은 이용자에게 있습니다.</p>
+        <p><b>개인정보</b> — 신청자 성함, 아이 이름·나이, 이메일, 그림 사진, 평소 모습 체크 항목은 리포트 제작·발송 목적으로만 사용하고 발송 후 30일 이내 파기합니다. 제3자 제공 및 위탁은 하지 않습니다.</p>
       </div>
     </div>
   </section>
@@ -883,7 +921,7 @@ select.inp{
   <!-- FINAL CTA -->
   <section class="final">
     <div class="wrap">
-      <h2>우리 아이 그림,<br>한 번 제대로 읽어 볼까요?</h2>
+      <h2>우리 아이 그림,<br>평소 모습과 함께 제대로 읽어 볼까요?</h2>
       <p>아이 그림 심리 리포트 · 29,000원 · 1:1 맞춤 PDF</p>
       <a href="#order" class="btn btn-primary" data-scroll="order">지금 신청하기 <span class="arrow" aria-hidden="true">→</span></a>
     </div>
@@ -950,6 +988,10 @@ select.inp{
           <span class="v" id="sDrawing">—</span>
         </div>
         <div class="srow">
+          <span class="k">평소 모습</span>
+          <span class="v" id="sMood">—</span>
+        </div>
+        <div class="srow">
           <span class="k">궁금한 점</span>
           <span class="v" id="sNote">—</span>
         </div>
@@ -971,11 +1013,12 @@ select.inp{
         <svg width="27" height="27" viewBox="0 0 24 24" fill="none"><path d="M4.5 12.4l4.6 4.6L19.5 6.6" stroke="#566B4F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
       <h3>주문이 접수되었습니다</h3>
-      <p class="done-sub">입금 확인 후, 그림 사진 1~3장을 아래 곳으로 보내 주세요. 사진과 정보를 받은 뒤 <b>24시간 이내</b>에 신청하신 이메일로 PDF 리포트를 발송해 드려요.</p>
+      <p class="done-sub">입금 확인 후, 그림 사진 2~4장을 아래 곳으로 보내 주세요. 사진과 정보를 받은 뒤 <b>24시간 이내</b>에 신청하신 이메일로 PDF 리포트를 발송해 드려요.</p>
       <div class="done-card">
         <div class="srow"><span class="k">주문번호</span><span class="v" id="orderNo">—</span></div>
         <div class="srow"><span class="k">상품</span><span class="v" id="dProduct">—</span></div>
         <div class="srow"><span class="k">그림 종류</span><span class="v" id="dDrawing">—</span></div>
+        <div class="srow"><span class="k">평소 모습</span><span class="v" id="dMood">—</span></div>
         <div class="srow"><span class="k">결제 금액</span><span class="v" id="dAmount">—</span></div>
       </div>
       <div class="done-box">
@@ -1101,11 +1144,19 @@ select.inp{
 
   /* ---------- sheet ---------- */
   var sheet = $('#sheet');
+  function getMoods(){
+    return $$('input[name="평소모습"]:checked').map(function(c){ return c.value; });
+  }
+  function moodText(){
+    var m = getMoods();
+    return m.length ? m.length + '개 선택 · ' + m.join(', ') : '선택 없음';
+  }
   function fillSummary(){
     $('#sAmount').textContent = won(PRICE);
     $('#sName').textContent = $('#name').value.trim();
     $('#sChild').textContent = $('#child').value.trim() + ' · ' + age.value.replace(/\D/g,'') + '세';
     $('#sDrawing').textContent = drawingSel.value || '아이가 그린 그림 그대로';
+    $('#sMood').textContent = moodText();
     $('#sNote').textContent = $('#note').value.trim() || '—';
     $('#sEmail').textContent = $('#email').value.trim();
   }
@@ -1151,6 +1202,8 @@ select.inp{
     $('#dProduct').textContent = '아이 그림 심리 리포트';
     var drawVal = drawingSel.value || '미정 · 그린 그림 그대로';
     $('#dDrawing').textContent = drawVal;
+    var moods = getMoods();
+    $('#dMood').textContent = moodText();
     $('#dAmount').textContent = won(PRICE);
 
     try {
@@ -1166,6 +1219,7 @@ select.inp{
           아이이름: $('#child').value.trim(),
           아이나이: age.value.replace(/\D/g,'') + '세',
           그림종류: drawVal,
+          평소모습: moods.length ? moods.join(', ') : '(선택 없음)',
           궁금한점: $('#note').value.trim() || '(없음)',
           이메일: $('#sEmail').textContent
         })
