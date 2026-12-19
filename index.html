@@ -277,7 +277,8 @@ body::after{
 /* ---------- bonus ---------- */
 .bonus{display:flex;gap:12px;align-items:flex-start;margin-top:12px;padding:15px 16px;border-radius:16px;background:var(--terra-soft);border:1px solid #EFD8C8}
 .bonus-tag{flex:0 0 auto;font-family:var(--serif);font-size:10px;font-weight:700;letter-spacing:.1em;color:#FFF8EF;background:var(--terra);border-radius:999px;padding:4px 8px;margin-top:2px}
-.bonus-txt b{display:block;font-size:14px;font-weight:700;letter-spacing:-0.02em;color:var(--ink);line-height:1.45}
+.bonus-txt > b{display:block;font-size:14px;font-weight:700;letter-spacing:-0.02em;color:var(--ink);line-height:1.45}
+.bonus-txt p b{font-weight:700;color:var(--ink)}
 .bonus-txt p{margin:4px 0 0;font-size:12.3px;line-height:1.7;color:var(--ink-2);word-break:keep-all}
 
 /* ---------- sample report ---------- */
@@ -355,7 +356,8 @@ body::after{
   display:grid;place-items:center;z-index:1;
 }
 .step-body{flex:1;min-width:0}
-.step-body b{display:block;padding-top:5px;font-size:15.5px;font-weight:700;letter-spacing:-0.02em;color:var(--ink);line-height:1.48;word-break:keep-all}
+.step-body > b{display:block;padding-top:5px;font-size:15.5px;font-weight:700;letter-spacing:-0.02em;color:var(--ink);line-height:1.48;word-break:keep-all}
+.step-body p b{font-weight:700;color:var(--ink)}
 .step-body p{margin:4px 0 0;font-size:13.5px;color:var(--ink-2);line-height:1.72;word-break:keep-all}
 .link-chips{margin-top:9px;display:flex;flex-wrap:wrap;gap:6px}
 .link-chip{
